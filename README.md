@@ -20,7 +20,7 @@
 
 Este repositório foi desenvolvido durante o curso no qual fui instrutor técnico na plataforma da **[DIO](https://dio.me)**. O objetivo é demonstrar como **gerar um Ebook digital completo utilizando ferramentas de Inteligência Artificial** (IAs) como ChatGPT e Gemini. O eBook gerado, foca nos principais seletores CSS.
 
-<a href="hhttps://github.com/CarvalhoNathan/prompts-recipe-to-create-a-ebook/blob/main/output/IronBuild%20-%20CSS.pdf" title="Ver o eBook em PDF agora" target="_blank"> 
+<a href="https://github.com/CarvalhoNathan/prompts-recipe-to-create-a-ebook/blob/main/output/IronBuild%20-%20CSS.pdf" title="Ver o eBook em PDF agora" target="_blank"> 
   <img alt="Link para leitura do PDF" src="https://img.shields.io/badge/Leia_o_Ebook_Completo-PDF-red?style=for-the-badge&logo=googledocs"/>
 </a>
 
